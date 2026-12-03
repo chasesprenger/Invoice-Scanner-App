@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E6E2D8"/>
+      <stop offset="100%" stop-color="#B8B2A6"/>
+    </linearGradient>
+    <linearGradient id="scannerBed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A2238"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#1A2238"/>
+    </linearGradient>
+    <linearGradient id="paperGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDEDED"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Shadow -->
+  <rect x="56" y="116" width="400" height="320" rx="24" fill="#1C2436" opacity="0.3"/>
+
+  <!-- Main Printer / Scanner Chassis -->
+  <rect x="48" y="104" width="416" height="300" rx="20" fill="url(#bodyGrad)" stroke="#7A7568" stroke-width="8"/>
+  
+  <!-- Inset Bevel Lines (Classic 32-Bit Look) -->
+  <rect x="56" y="112" width="400" height="284" rx="14" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.8"/>
+
+  <!-- Top Feed Paper Sheet Coming Out -->
+  <path d="M128 40 L384 40 L384 120 L128 120 Z" fill="url(#paperGrad)" stroke="#808080" stroke-width="4"/>
+  <!-- Paper Text Lines -->
+  <line x1="160" y1="60" x2="352" y2="60" stroke="#BA0C2F" stroke-width="6" stroke-linecap="round"/>
+  <line x1="160" y1="80" x2="300" y2="80" stroke="#555555" stroke-width="4" stroke-linecap="round"/>
+  <line x1="160" y1="96" x2="330" y2="96" stroke="#555555" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Scanner Glass & Laser Beam Slot -->
+  <rect x="84" y="140" width="344" height="70" rx="10" fill="#0E131F" stroke="#333333" stroke-width="4"/>
+  <rect x="94" y="165" width="324" height="20" rx="4" fill="url(#scannerBed)"/>
+  
+  <!-- Glowing Scan Line -->
+  <line x1="100" y1="175" x2="412" y2="175" stroke="#FFFFFF" stroke-width="3" opacity="0.9"/>
+
+  <!-- Retro LED Display Matrix (Arcade Green) -->
+  <rect x="84" y="240" width="200" height="60" rx="8" fill="#0A0E17" stroke="#333333" stroke-width="4"/>
+  <text x="96" y="278" font-family="Courier, monospace" font-size="26" font-weight="bold" fill="#00FF66" letter-spacing="2">INV SCAN v3</text>
+
+  <!-- Physical Beveled Control Buttons -->
+  <!-- Start Button (Green Arcade Button) -->
+  <circle cx="330" cy="270" r="22" fill="#00AA44" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="330" cy="270" r="16" fill="#00FF66"/>
+
+  <!-- Stop Button (Scarlet Button) -->
+  <circle cx="390" cy="270" r="22" fill="#880011" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="390" cy="270" r="16" fill="#BA0C2F"/>
+
+  <!-- Paper Output Tray -->
+  <path d="M104 330 L408 330 L388 380 L124 380 Z" fill="#2B303C" stroke="#1A1F2C" stroke-width="4"/>
+  <rect x="130" y="340" width="252" height="30" rx="4" fill="#FFFFFF" opacity="0.9"/>
+  <line x1="150" y1="355" x2="310" y2="355" stroke="#333" stroke-width="3" stroke-dasharray="8 6"/>
+
+</svg>
